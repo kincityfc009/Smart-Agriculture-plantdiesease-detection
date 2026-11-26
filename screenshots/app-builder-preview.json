@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Fieldleaf — Plant Disease Detection",
+      "hasCanvas": false,
+      "bodyTextLen": 2254,
+      "bodyTextHash": "8982e3334da4ef2d13f9b179acaf3cff8d893b7a4106c9c8b75345b201e83dd8",
+      "bodyTextPrefix": "Skip to scanner Fieldleaf On-device leaf scan · 38 classes How i",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Fieldleaf — Plant Disease Detection",
+      "hasCanvas": false,
+      "bodyTextLen": 3518,
+      "bodyTextHash": "d0b61310428df8792cc6322a0f0ac1ee64fd8681c235fbd7f80d603b0b889cb6",
+      "bodyTextPrefix": "Skip to scanner Fieldleaf On-device leaf scan · 38 classes How i",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
